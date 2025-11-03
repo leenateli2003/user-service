@@ -1,0 +1,9 @@
+#cloud:
+ # aws:
+    #credentials:
+     # access-key: YOUR_AWS_ACCESS_KEY
+      #secret-key: YOUR_AWS_SECRET_KEY
+    #region:
+     # static: ap-south-1   # change to your region
+    #s3:
+     # bucket: skillswap-certifications
